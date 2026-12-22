@@ -1,0 +1,196 @@
+{
+ "sample": false,
+ "theme": "jp",
+ "name": "福岡三天兩夜（範例交付包）",
+ "city": "福岡",
+ "country": "日本",
+ "start": "2027-03-10",
+ "end": "2027-03-12",
+ "fromTz": "Asia/Taipei",
+ "toTz": "Asia/Tokyo",
+ "cur": "JPY",
+ "home": "TWD",
+ "rate": 0,
+ "out": {
+  "airline": "",
+  "no": "",
+  "from": "TPE",
+  "ft": "",
+  "to": "FUK",
+  "tt": "",
+  "dd": "2027-03-10",
+  "dt": "",
+  "ad": "2027-03-10",
+  "at": ""
+ },
+ "ret": {
+  "airline": "",
+  "no": "",
+  "from": "FUK",
+  "ft": "",
+  "to": "TPE",
+  "tt": "",
+  "dd": "2027-03-12",
+  "dt": "",
+  "ad": "2027-03-12",
+  "at": ""
+ },
+ "hotels": [
+  {
+   "id": "h1",
+   "name": "住宿待填（建議住 博多站前）",
+   "addr": "福岡 博多站前",
+   "station": "JR 博多站",
+   "walk": "",
+   "cin": "15:00",
+   "cout": "11:00",
+   "book": ""
+  }
+ ],
+ "days": {
+  "1": {
+   "w": {
+    "icon": "🌤️",
+    "hi": "",
+    "lo": "",
+    "rain": "",
+    "wear": ""
+   },
+   "hotel": "h1",
+   "plans": {
+    "sun": [
+     {
+      "id": "a1",
+      "time": "15:00",
+      "type": 0,
+      "name": "大濠公園",
+      "done": false,
+      "stay": "1.5 小時"
+     },
+     {
+      "id": "a2",
+      "time": "18:30",
+      "type": 1,
+      "name": "博多拉麵（區域＋類型，未查證）",
+      "done": false,
+      "cuisine": "拉麵",
+      "dish": "豚骨拉麵",
+      "budget": "約 ¥1,000–1,800／人（估算）",
+      "booking": "免訂位，尖峰需排隊"
+     }
+    ],
+    "rain": []
+   },
+   "legs": {
+    "a1>a2": {
+     "walk": "on",
+     "dist": "就近步行"
+    }
+   },
+   "exp": []
+  },
+  "2": {
+   "w": {
+    "icon": "🌤️",
+    "hi": "",
+    "lo": "",
+    "rain": "",
+    "wear": ""
+   },
+   "hotel": "h1",
+   "plans": {
+    "sun": [
+     {
+      "id": "a3",
+      "time": "09:30",
+      "type": 0,
+      "name": "太宰府天滿宮",
+      "done": false,
+      "stay": "2 小時",
+      "must": "on"
+     },
+     {
+      "id": "a4",
+      "time": "12:30",
+      "type": 1,
+      "name": "太宰府表參道（區域＋類型，未查證）",
+      "done": false,
+      "cuisine": "小吃",
+      "dish": "梅枝餅",
+      "budget": "約 ¥1,000／人（估算）",
+      "booking": "免訂位"
+     },
+     {
+      "id": "a5",
+      "time": "15:00",
+      "type": 2,
+      "name": "天神地下街",
+      "done": false,
+      "goods": "雜貨、藥妝",
+      "tax": "退稅規定請查官方公告，2026/11 起為離境後退款",
+      "hours": "請查官網"
+     }
+    ],
+    "rain": []
+   },
+   "legs": {
+    "a3>a4": {
+     "walk": "on",
+     "dist": "就近步行"
+    },
+    "a4>a5": {
+     "by": "地鐵／巴士"
+    }
+   },
+   "exp": []
+  },
+  "3": {
+   "w": {
+    "icon": "🌤️",
+    "hi": "",
+    "lo": "",
+    "rain": "",
+    "wear": ""
+   },
+   "hotel": "",
+   "plans": {
+    "sun": [
+     {
+      "id": "a6",
+      "time": "09:00",
+      "type": 3,
+      "name": "飯店退房，前往機場",
+      "done": false
+     },
+     {
+      "id": "a7",
+      "time": "11:00",
+      "type": 2,
+      "name": "博多車站商圈",
+      "done": false,
+      "goods": "伴手禮",
+      "hours": "請查官網"
+     }
+    ],
+    "rain": []
+   },
+   "legs": {
+    "a6>a7": {
+     "by": "地鐵／巴士"
+    }
+   },
+   "exp": []
+  }
+ },
+ "planner": {
+  "verified": false,
+  "assumptions": [
+   "2 位成人、中等預算、不自駕",
+   "航班時間尚未確定，抵達與離境日行程為暫定"
+  ],
+  "unverified": [
+   "所有店名與營業時間",
+   "價格皆為估算"
+  ]
+ }
+}

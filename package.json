@@ -1,0 +1,8 @@
+{
+  "name": "travel-journal",
+  "version": "1.0.0",
+  "description": "自由行旅遊手帳網站（手機優先、繁體中文、資料存在瀏覽器）",
+  "scripts": {
+    "test": "node tests/test-autoplan.js app.js && node tests/test-e2e.js app.js && node tests/test-phase3.js app.js && node tests/test-fx.js app.js && node tests/validate-handoff.js skills/travel-planner/handoff-example.json app.js"
+  }
+}
